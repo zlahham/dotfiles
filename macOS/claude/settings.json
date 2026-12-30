@@ -1,4 +1,10 @@
 {
+  "permissions": {
+    "ask": [
+      "mcp__plugin_engineering_slack__slack_send_message",
+      "mcp__plugin_engineering_slack__slack_schedule_message"
+    ]
+  },
   "statusLine": {
     "type": "command",
     "command": "~/.claude/scripts/statusline.py"
